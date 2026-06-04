@@ -1,0 +1,39 @@
+# COMPONENTES HABITUALES
+
+Expansores:
+
+- MCP23S17
+
+Shift Registers:
+
+- 74HC595
+- 74HC165
+
+Ethernet:
+
+- W5500
+
+Audio:
+
+- MAX98357A
+
+BLE:
+
+- nRF52810
+- nRF52832
+
+MOSFET:
+
+- AO3400A
+
+Sensores:
+
+- LSM6DSL
+- LSM6DSO
+- LIS2MDL
+
+Displays:
+
+- SSD1306
+- TM1637
+- WS2812B
